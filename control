@@ -1,10 +1,10 @@
 Package: com.ps.recordntorch
 Name: Record 'n' Torch (iOS 11+)
-Depends: mobilesubstrate, firmware (>= 11.0), gsc.camera-flash
+Depends: mobilesubstrate, firmware (>= 11.0), gsc.camera-flash, firmware (<< 27.0) | com.opa334.libundirect (>= 1.1.6)
 Conflicts: org.thebigboss.recordntorch, com.spicat.recordntorch
 Replaces: org.thebigboss.recordntorch, com.spicat.recordntorch
 Provides: org.thebigboss.recordntorch, com.spicat.recordntorch
-Version: 1.8.4
+Version: 1.8.5
 Architecture: iphoneos-arm
 Description: Toggles flashlight LEDs while recording video.
 Author: PoomSmart
